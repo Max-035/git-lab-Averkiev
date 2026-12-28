@@ -1,4 +1,4 @@
-maxiter = 1000
+maxiter = 500
 
 x_start = float(input("x_start = "))
 x_end = float(input("x-end = "))
