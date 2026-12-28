@@ -1,9 +1,9 @@
 maxiter = 1000
 
-x_start = float(input())
-x_end = float(input())
-dx = float(input())
-eps = float(input())
+x_start = float(input("x_start = "))
+x_end = float(input("x-end = "))
+dx = float(input("шаг = "))
+eps = float(input("эпсилон = "))
 
 print("\nТаблица значений функции f(x) = 3 * (1 + x)^(1/3) - 3")
 line = "-" * 69
