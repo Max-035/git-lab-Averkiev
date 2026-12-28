@@ -27,4 +27,4 @@ try:
     print(par)
 
 except FileNotFoundError:
-    print('Ошибка')
+    print('Ошибка: файл rec.txt не найден')
