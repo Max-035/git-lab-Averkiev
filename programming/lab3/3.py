@@ -10,6 +10,6 @@ for i in a:
     na[k[0]][k[1]] += int(k[2])
 
 for i in sorted(na.keys()):
-    print(f'{i}')
+    print(f'\nПокупатель: {i}')
     for j in sorted(na[i].keys()):
         print(f'{j} {na[i][j]}')
