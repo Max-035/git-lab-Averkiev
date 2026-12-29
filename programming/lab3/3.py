@@ -1,3 +1,4 @@
+# Лабораторная работа 3: обработка данных о заказах с помощью словарей
 a = ['Ivanov paper 10', 'Petrov pen 5', 'Ivanov marker 3', 'Ivanov paper 7', 'Petrov envelope 20', 'Petrov envelope 5']
 na = {}
 for i in a:
