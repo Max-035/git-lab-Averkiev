@@ -13,7 +13,7 @@
 2. [Основы Git и GitHub](certificates/course-2.pdf)
 
 ## Ссылка на страницу проекта
-https://github.io
+https://Max-035.github.io/git-lab-Averkiev/
 
 Статус проекта: готово к сдаче (основная ветка main)
 
